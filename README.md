@@ -1,6 +1,23 @@
 # herethere
 herethere stims- Contains all videos for HereThere 
 
+### ZIP FILES ###
+
+[herethere_general_assets.zip](https://github.com/user-attachments/files/35749382/herethere_general_assets.zip)
+
+
+[heretheretrainings.zip](https://github.com/user-attachments/files/35749434/heretheretrainings.zip)
+
+
+[heretheretesttrials.zip](https://github.com/user-attachments/files/35749557/heretheretesttrials.zip)
+
+# kitty
+https://github.com/user-attachments/assets/7668a7d7-db76-465c-97b5-b3969c7364e9
+
+
+[heretheretesttrials2.zip](https://github.com/user-attachments/files/35750120/heretheretesttrials2.zip)
+
+
 ## general slide assets
 
 # introduction to panda
